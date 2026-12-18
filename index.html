@@ -4,28 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <!-- npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
--->
-    <link rel="stylesheet" href="dist/output.css">.
+    <!-- npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch -->
+    <link rel="stylesheet" href="dist/output.css">
 </head>
 <body>
-        <!-- NAVBAR (Flexbox + Responsive) -->
+    <!-- NAVBAR (Flexbox + Responsive) -->
     <nav class="flex flex-col md:flex-row justify-between items-center p-4 bg-slate-900 text-white gap-4">
-    <div class="font-bold text-xl">BrandKu</div>
-    <div class="flex gap-6">
-        <a href="#">Home</a>
-        <a href="#">Produk</a>
-        <a href="#">Kontak</a>
-    </div>
+        <div class="font-bold text-xl">BrandKu</div>
+        <div class="flex gap-6">
+            <a href="#">Home</a>
+            <a href="#">Produk</a>
+            <a href="#">Kontak</a>
+        </div>
     </nav>
 
     <!-- MAIN CONTENT (Grid + Responsive) -->
     <main class="max-w-6xl mx-auto p-6">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="p-4 border rounded-lg shadow">Card 1</div>
-        <div class="p-4 border rounded-lg shadow">Card 2</div>
-        <div class="p-4 border rounded-lg shadow">Card 3</div>
-    </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="p-4 border rounded-lg shadow">Card 1</div>
+            <div class="p-4 border rounded-lg shadow">Card 2</div>
+            <div class="p-4 border rounded-lg shadow">Card 3</div>
+        </div>
     </main>
+
+    <!-- TAMBAHAN BARU: FOOTER (Flexbox + Responsive) -->
+    <footer class="bg-slate-900 text-slate-300 mt-10">
+        <div class="max-w-6xl mx-auto p-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <p>© 2026 BrandKu. Semua hak dilindungi.</p>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-white">Instagram</a>
+                <a href="#" class="hover:text-white">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
